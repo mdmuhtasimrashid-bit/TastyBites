@@ -1,0 +1,346 @@
+/* Card style for food item */
+.food-item {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+  padding: 22px 18px 20px 18px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  transition: box-shadow 0.2s, transform 0.2s;
+  min-width: 0;
+  min-height: 340px;
+  max-width: 340px;
+  margin: 0 auto;
+  border: 1px solid #f0f0f0;
+  align-items: center;
+}
+
+.food-item:hover {
+  box-shadow: 0 8px 32px rgba(0,0,0,0.16);
+  transform: translateY(-4px) scale(1.015);
+}
+
+/* Make add-to-cart and wishlist icons more visible and smooth */
+.wishlist-icon, .add {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 32px;
+  height: 32px;
+  background: rgba(255,255,255,0.95);
+  border-radius: 50%;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  cursor: pointer;
+  transition: box-shadow 0.2s, background 0.2s;
+}
+
+.add {
+  right: 16px;
+  top: 60px;
+  background: #e23744;
+  color: #fff;
+  border: none;
+  width: 36px;
+  height: 36px;
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(226,55,68,0.10);
+}
+
+.add:hover {
+  background: #cc3140;
+}
+
+.food-item-img-container {
+  width: 100%;
+  aspect-ratio: 1/1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f4f6fa;
+  border-radius: 14px;
+  overflow: hidden;
+  margin-bottom: 16px;
+  border: 1px solid #eaeaea;
+  position: relative;
+}
+
+.food-item-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 14px;
+  display: block;
+  background: #f4f6fa;
+}
+
+/* Ensure counter is visible and smooth */
+.food-item-counter {
+  position: absolute;
+  top: 110px;
+  right: 16px;
+  background: rgba(255,255,255,0.97);
+  border-radius: 18px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 10px;
+  z-index: 10;
+}
+
+/* Responsive adjustments for icons */
+@media (max-width: 768px) {
+  .wishlist-icon, .add, .food-item-counter {
+    right: 10px;
+    top: unset;
+    bottom: 10px;
+    width: 30px;
+    height: 30px;
+  }
+  .add {
+    top: unset;
+    bottom: 50px;
+  }
+  .food-item-counter {
+    top: unset;
+    bottom: 10px;
+    padding: 3px 8px;
+  }
+}
+/* Card style for food item */
+.food-item {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+  padding: 22px 18px 20px 18px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  transition: box-shadow 0.2s, transform 0.2s;
+  min-width: 0;
+  min-height: 340px;
+  max-width: 340px;
+  margin: 0 auto;
+  border: 1px solid #f0f0f0;
+}
+
+.food-item:hover {
+  box-shadow: 0 8px 32px rgba(0,0,0,0.16);
+  transform: translateY(-4px) scale(1.015);
+}
+/* Container for the food image to control aspect ratio and layout */
+.food-item-img-container {
+  width: 100%;
+  aspect-ratio: 1/1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f8f8f8;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+/* Food image styling for proper fit and appearance */
+.food-item-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+}
+/* Add these styles to your existing FoodItem.css */
+
+/* Dietary mismatch styling */
+.food-item.dietary-mismatch {
+  opacity: 0.7;
+  filter: grayscale(20%);
+}
+
+.food-item.dietary-mismatch:hover {
+  opacity: 1;
+  filter: none;
+}
+
+/* Dietary tags */
+.dietary-tags {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  z-index: 5;
+}
+
+.dietary-tag {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 12px;
+  padding: 2px 6px;
+  font-size: 0.7rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+}
+
+.dietary-tag.vegetarian {
+  background: rgba(76, 175, 80, 0.9);
+  color: white;
+}
+
+.dietary-tag.vegan {
+  background: rgba(46, 125, 50, 0.9);
+  color: white;
+}
+
+.dietary-tag.gluten-free {
+  background: rgba(255, 152, 0, 0.9);
+  color: white;
+}
+
+.dietary-tag.dairy-free {
+  background: rgba(33, 150, 243, 0.9);
+  color: white;
+}
+
+.dietary-tag.nut-free {
+  background: rgba(156, 39, 176, 0.9);
+  color: white;
+}
+
+.dietary-tag.halal {
+  background: rgba(76, 175, 80, 0.9);
+  color: white;
+}
+
+.dietary-tag.kosher {
+  background: rgba(63, 81, 181, 0.9);
+  color: white;
+}
+
+.dietary-tag.keto {
+  background: rgba(255, 87, 34, 0.9);
+  color: white;
+}
+
+.dietary-tag.paleo {
+  background: rgba(121, 85, 72, 0.9);
+  color: white;
+}
+
+/* Allergen information in food item details */
+.allergen-info {
+  margin: 8px 0;
+  padding: 6px 8px;
+  background: #fff3cd;
+  border: 1px solid #ffeaa7;
+  border-radius: 6px;
+  font-size: 0.8rem;
+}
+
+.allergen-label {
+  font-weight: 600;
+  color: #856404;
+  margin-right: 5px;
+}
+
+.allergen-list {
+  color: #856404;
+  font-weight: 500;
+}
+
+/* Dietary mismatch warning */
+.dietary-mismatch-warning {
+  margin: 8px 0;
+  padding: 6px 8px;
+  background: #f8d7da;
+  border: 1px solid #f5c6cb;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  color: #721c24;
+  text-align: center;
+}
+
+.dietary-mismatch-warning span {
+  font-weight: 600;
+}
+
+/* Add to cart button warning style */
+.add.dietary-warning {
+  filter: hue-rotate(45deg) brightness(0.8);
+}
+
+.add.dietary-warning:hover {
+  filter: none;
+}
+
+/* Discount price styling */
+.food-item-price-section {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.food-item-price.discounted {
+  text-decoration: line-through;
+  color: #999;
+  font-size: 0.9rem;
+}
+
+.food-item-discount-price {
+  color: #ff6347;
+  font-weight: bold;
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.discount-badge {
+  background: #ff6347;
+  color: white;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .dietary-tags {
+    flex-direction: row;
+    top: 4px;
+    right: 4px;
+  }
+  
+  .dietary-tag {
+    font-size: 0.6rem;
+    padding: 1px 4px;
+  }
+  
+  .allergen-info,
+  .dietary-mismatch-warning {
+    font-size: 0.7rem;
+    padding: 4px 6px;
+  }
+}
+
+@media (max-width: 480px) {
+  .dietary-tags {
+    position: static;
+    margin: 5px 0;
+    justify-content: center;
+  }
+  
+  .allergen-info {
+    margin: 5px 0;
+  }
+}

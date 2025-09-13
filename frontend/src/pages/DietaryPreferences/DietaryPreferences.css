@@ -1,0 +1,381 @@
+.dietary-preferences {
+  padding: 40px 20px;
+  min-height: 80vh;
+  background-color: #f8f9fa;
+}
+
+.dietary-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.dietary-header {
+  background: linear-gradient(135deg, #ff6b6b, #ee5a52);
+  color: white;
+  padding: 40px;
+  text-align: center;
+}
+
+.dietary-header h2 {
+  margin: 0 0 10px 0;
+  font-size: 2.5rem;
+  font-weight: 600;
+}
+
+.dietary-header p {
+  margin: 0;
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+.dietary-content {
+  padding: 40px;
+}
+
+.dietary-section {
+  margin-bottom: 50px;
+}
+
+.dietary-section h3 {
+  color: #333;
+  font-size: 1.8rem;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.section-description {
+  color: #666;
+  font-size: 1rem;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+/* Dietary Types Grid */
+.dietary-types-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.dietary-type-card {
+  border: 2px solid #e9ecef;
+  border-radius: 12px;
+  padding: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dietary-type-card:hover {
+  border-color: #ff6b6b;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(255, 107, 107, 0.2);
+}
+
+.dietary-type-card.selected {
+  border-color: #ff6b6b;
+  background: #fff5f5;
+}
+
+.dietary-type-content h4 {
+  margin: 0 0 5px 0;
+  color: #333;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.dietary-type-content p {
+  margin: 0;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.dietary-type-checkbox input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  accent-color: #ff6b6b;
+}
+
+/* Allergies Section */
+.allergies-subsection {
+  margin-bottom: 30px;
+}
+
+.allergies-subsection h4 {
+  color: #333;
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.allergies-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.allergy-tag {
+  background: #f8f9fa;
+  border: 2px solid #dee2e6;
+  border-radius: 25px;
+  padding: 8px 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+  font-weight: 500;
+  position: relative;
+}
+
+.allergy-tag:hover {
+  border-color: #ffc107;
+  background: #fff3cd;
+}
+
+.allergy-tag.selected {
+  background: #fff3cd;
+  border-color: #ffc107;
+  color: #856404;
+}
+
+.allergy-tag .remove-x {
+  margin-left: 8px;
+  font-weight: bold;
+  color: #dc3545;
+}
+
+/* Custom Allergy Input */
+.custom-allergy-input {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  max-width: 400px;
+}
+
+.custom-allergy-input input {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #dee2e6;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.custom-allergy-input input:focus {
+  outline: none;
+  border-color: #ff6b6b;
+}
+
+.add-allergy-btn {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.add-allergy-btn:hover:not(:disabled) {
+  background: #218838;
+}
+
+.add-allergy-btn:disabled {
+  background: #6c757d;
+  cursor: not-allowed;
+}
+
+/* Selected Allergies */
+.selected-allergies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.selected-allergy-tag {
+  background: #f8d7da;
+  border: 2px solid #f5c6cb;
+  border-radius: 20px;
+  padding: 6px 12px;
+  font-size: 0.9rem;
+  color: #721c24;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.remove-allergy-btn {
+  background: none;
+  border: none;
+  color: #dc3545;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 0;
+  line-height: 1;
+}
+
+.remove-allergy-btn:hover {
+  color: #c82333;
+}
+
+/* Action Buttons */
+.dietary-actions {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin: 40px 0;
+  padding-top: 30px;
+  border-top: 2px solid #e9ecef;
+}
+
+.btn-save {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 150px;
+}
+
+.btn-save:hover:not(:disabled) {
+  background: #218838;
+  transform: translateY(-1px);
+}
+
+.btn-save:disabled {
+  background: #6c757d;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.btn-reset {
+  background: #6c757d;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 150px;
+}
+
+.btn-reset:hover:not(:disabled) {
+  background: #5a6268;
+  transform: translateY(-1px);
+}
+
+/* Info Section */
+.dietary-info {
+  margin-top: 40px;
+}
+
+.info-card {
+  background: #e7f3ff;
+  border: 2px solid #b3d9ff;
+  border-radius: 12px;
+  padding: 25px;
+}
+
+.info-card h4 {
+  color: #0056b3;
+  margin: 0 0 15px 0;
+  font-size: 1.2rem;
+}
+
+.info-card ul {
+  margin: 0;
+  padding-left: 20px;
+  color: #004085;
+}
+
+.info-card li {
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .dietary-preferences {
+    padding: 20px 10px;
+  }
+
+  .dietary-container {
+    margin: 0 10px;
+  }
+
+  .dietary-header {
+    padding: 30px 20px;
+  }
+
+  .dietary-header h2 {
+    font-size: 2rem;
+  }
+
+  .dietary-content {
+    padding: 30px 20px;
+  }
+
+  .dietary-types-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dietary-type-card {
+    padding: 15px;
+  }
+
+  .custom-allergy-input {
+    flex-direction: column;
+    align-items: stretch;
+    max-width: none;
+  }
+
+  .dietary-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .btn-save,
+  .btn-reset {
+    width: 100%;
+    max-width: 200px;
+  }
+}
+
+@media (max-width: 480px) {
+  .dietary-header h2 {
+    font-size: 1.8rem;
+  }
+
+  .dietary-header p {
+    font-size: 1rem;
+  }
+
+  .dietary-content {
+    padding: 20px 15px;
+  }
+
+  .allergies-grid {
+    gap: 8px;
+  }
+
+  .allergy-tag {
+    font-size: 0.8rem;
+    padding: 6px 12px;
+  }
+}

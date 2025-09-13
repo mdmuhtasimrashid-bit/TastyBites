@@ -1,0 +1,129 @@
+.dietary-filter {
+  background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+  border: 1px solid #dee2e6;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.dietary-filter-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.dietary-filter-header h3 {
+  margin: 0;
+  color: #333;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.filter-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  color: #495057;
+}
+
+.filter-toggle input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #28a745;
+}
+
+.toggle-text {
+  font-size: 0.95rem;
+}
+
+.active-preferences {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.preference-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.section-label {
+  font-weight: 600;
+  color: #495057;
+  font-size: 0.9rem;
+  min-width: 100px;
+}
+
+.preference-tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.preference-tag {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.preference-tag.dietary-type {
+  background: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.preference-tag.allergy {
+  background: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .dietary-filter {
+    padding: 15px;
+  }
+  
+  .dietary-filter-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  
+  .dietary-filter-header h3 {
+    font-size: 1.2rem;
+  }
+  
+  .preference-section {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  
+  .section-label {
+    min-width: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .dietary-filter {
+    padding: 12px;
+  }
+  
+  .dietary-filter-header h3 {
+    font-size: 1.1rem;
+  }
+  
+  .preference-tag {
+    font-size: 0.75rem;
+    padding: 3px 10px;
+  }
+}

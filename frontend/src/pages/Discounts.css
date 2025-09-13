@@ -1,0 +1,103 @@
+.discounts-page {
+  padding: 2rem;
+  background: #f8f9fa;
+  min-height: 100vh;
+}
+.discounts-title {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-weight: 700;
+  font-size: 2.2rem;
+  color: #2d3748;
+}
+.discount-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+.discount-food-card {
+  background: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  transition: transform 0.2s;
+}
+.discount-food-card:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 4px 18px rgba(49,130,206,0.13);
+}
+.discount-food-img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 0.75rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.07);
+  background: #f1f1f1;
+}
+.discount-food-name {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #2b2b2b;
+  margin-bottom: 0.5rem;
+  text-align: center;
+}
+.discount-food-restaurant {
+  color: #4a5568;
+  font-size: 1rem;
+  margin-bottom: 0.25rem;
+}
+.discount-food-rating {
+  color: #f6ad55;
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+}
+.discount-food-expiry {
+  color: #e53e3e;
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+}
+.discount-food-original {
+  text-decoration: line-through;
+  color: #a0aec0;
+  font-size: 1rem;
+  margin-bottom: 0.25rem;
+}
+.discount-food-price {
+  color: #38a169;
+  font-weight: 700;
+  font-size: 1.15rem;
+  margin-bottom: 0.5rem;
+}
+.discount-food-percentage {
+  color: #3182ce;
+  font-weight: 500;
+}
+.discount-add-btn {
+  background: linear-gradient(90deg,#38a169,#3182ce);
+  color: #fff;
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.6rem 1.5rem;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 0.5rem;
+  box-shadow: 0 1px 6px rgba(49,130,206,0.12);
+  transition: background 0.2s;
+}
+.discount-badge {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: #e53e3e;
+  color: #fff;
+  border-radius: 0.5rem;
+  padding: 0.2rem 0.7rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+}

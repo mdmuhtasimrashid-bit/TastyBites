@@ -1,0 +1,97 @@
+.header{
+    height: 33vw;
+    margin: 30px auto;
+    background: url('/header_img.png') no-repeat;
+    background-size: cover;
+    position: relative;
+}
+.header-contents{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 1.5vw;
+    max-width: 50%;
+    bottom: 10%;
+    left: 6vw;
+    animation: fadeIn 3s;
+}
+
+.header-contents h2 {
+    font-weight: 500;
+    color: white;
+    font-size: max(4.5vw,22px);
+    margin-bottom: 1rem;
+}
+
+.header-contents p {
+    color: white;
+    font-size: 1vw;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+
+.header-contents button {
+    border: none;
+    color: #747474;
+    font-weight: 500;
+    padding: 1vw 2.3vw;
+    background-color: white;
+    font-size: max(1vw,13px);
+    border-radius: 50px;
+}
+
+.header-btn-group {
+    display: flex;
+    gap: 1vw;
+    margin-top: 1vw;
+}
+
+.header-donate-btn, .header-charity-btn {
+    display: inline-block;
+    padding: 1vw 2.5vw;
+    font-size: max(1.2vw, 16px);
+    font-weight: 600;
+    border-radius: 30px;
+    text-decoration: none;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.header-donate-btn {
+    background: linear-gradient(90deg, #ffb347 0%, #ffcc80 100%);
+    color: #4a2c00;
+    border: 2px solid #ff9800;
+}
+
+.header-charity-btn {
+    background: linear-gradient(90deg, #7ed957 0%, #b2ff66 100%);
+    color: #1b5e20;
+    border: 2px solid #43a047;
+}
+
+.header-donate-btn:hover, .header-charity-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+}
+
+.header-contents button:hover {
+    background: #e55a2b;
+}    
+
+@media (max-width:1050px) {
+    .header-contents{
+        max-width: 45%;
+    }
+}
+@media (max-width:750px) {
+    .header-contents{
+        max-width: 65%;
+    }
+    .header-contents p{
+        display: none;
+    }
+    .header-contents button{
+        padding: 2vw 4vw;
+    }
+}
